@@ -1,34 +1,55 @@
-# Visual Product Matcher
+# Visual Product Matcher 🔍
 
-A web application that helps users find visually similar products based on uploaded images. Built with React, Node.js, Express, and MongoDB.
+A full-stack web application that helps users find visually similar products by uploading images or providing image URLs. The app uses keyword extraction from image sources to match with products in the database.
 
-## Features
+## 🌐 Live Demo
+https://visual-product-matcher-tau-ten.vercel.app/
 
-- 📸 Upload images or provide image URLs to search
-- 🔍 Find visually similar products from a database of 50+ items
-- 🎯 Filter results by similarity score and category
-- 📱 Fully responsive design for mobile and desktop
-- ⚡ Real-time loading states and error handling
-- 🎨 Modern Material-UI interface
+## Demo link
+  shoes-https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg
+  watch-https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg
 
-## Tech Stack
 
-- **Frontend**: React, Material-UI, Axios
-- **Backend**: Node.js, Express, MongoDB
-- **Image Processing**: Sharp, Multer
-- **Database**: MongoDB Atlas
-- **Deployment**: Vercel (Frontend), Render (Backend)
+## ✨ Features
 
-## Installation
+✅ **Image Upload Search** - Upload images directly from your device (Max 5MB)  
+✅ **URL Search** - Paste any image URL to find similar products  
+✅ **Smart Category Detection** - Automatically identifies product categories from image names  
+✅ **Real-time Results** - Instant matching with similarity scores  
+✅ **Responsive Design** - Works perfectly on desktop, tablet, and mobile  
+✅ **Product Database** - Pre-loaded with sample products across categories  
 
-### Prerequisites
+---
+
+## 🛠️ Tech Stack
+
+### **Frontend** 
+- **React.js** - UI library
+- **CSS3** - Styling and responsive design
+- **Vercel** - Hosting and deployment
+
+### **Backend**
+- **Node.js** - Runtime environment
+- **Express.js** - Web framework
+- **MongoDB Atlas** - Cloud database
+- **Multer** - File upload handling
+- **Render** - Backend hosting
+
+### **Tools & APIs**
+- **Git & GitHub** - Version control
+- **Axios** - HTTP requests
+- **CORS** - Cross-origin resource sharing
+- **dotenv** - Environment variables
+
+---
+
+## 📋 Prerequisites
+
+Before running locally, ensure you have:
 - Node.js (v14 or higher)
-- MongoDB (local or Atlas)
-- npm or yarn
+- npm or yarn package manager
+- MongoDB Atlas account (or local MongoDB)
+- Git
 
-### Step-by-Step Setup
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/visual-product-matcher.git
-   cd visual-product-matcher
+
