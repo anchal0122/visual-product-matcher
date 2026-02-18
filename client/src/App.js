@@ -35,7 +35,7 @@ import {
 } from '@mui/icons-material';
 import { useDropzone } from 'react-dropzone';
 import axios from 'axios';
-import API_BASE_URL from './config';  // ✅ IMPORT ADDED
+import API_BASE_URL from './config';  // This now points to 'https://visual-product-matcher-uqlo.onrender.com'
 
 function App() {
   const [activeTab, setActiveTab] = useState(0);
@@ -82,7 +82,7 @@ function App() {
     }
   });
 
-  // Handle URL input - ✅ FIXED with API_BASE_URL
+  // Handle URL input - UPDATED with /api
   const handleUrlSubmit = async () => {
     if (!imageUrl) {
       setError('Please enter an image URL');
@@ -95,7 +95,8 @@ function App() {
       setLoading(true);
       setError('');
       
-      const response = await axios.post(`${API_BASE_URL}/search/url`, {
+      // ✅ FIXED: Added /api to the endpoint
+      const response = await axios.post(`${API_BASE_URL}/api/search/url`, {
         imageUrl: imageUrl
       });
       
@@ -117,7 +118,7 @@ function App() {
     }
   };
 
-  // Handle file upload search - ✅ FIXED with API_BASE_URL
+  // Handle file upload search - UPDATED with /api
   const handleFileSearch = async () => {
     if (!uploadedImage || !queryImage) {
       setError('Please upload an image first');
@@ -131,7 +132,8 @@ function App() {
       setLoading(true);
       setError('');
       
-      const response = await axios.post(`${API_BASE_URL}/search/image`, formData, {
+      // ✅ FIXED: Added /api to the endpoint
+      const response = await axios.post(`${API_BASE_URL}/api/search/image`, formData, {
         headers: {
           'Content-Type': 'multipart/form-data'
         }
